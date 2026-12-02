@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T06:34:18Z",
+ "generated": "2026-12-02T06:18:19Z",
  "latest": {
   "pravo-tambov|russia/tambov/acts": {
    "attempt": 1,
@@ -12,26 +12,43 @@
     "sampled": 2
    },
    "census": {
-    "checked": 1813,
+    "checked": 1825,
     "current": 1813,
     "gone": 0,
     "held": 1813,
     "newest_in_repo": "2026-11-06",
-    "pending": 0,
+    "pending": 12,
     "repo": 1813,
-    "source_in_scope": 1813
+    "source_in_scope": 1825
    },
-   "check_id": "ru-pravo-tambov-20261201T061212Z",
-   "commits": null,
+   "check_id": "ru-pravo-tambov-20261202T060059Z",
+   "commits": {
+    "count": 2,
+    "from": "73ee9588c06495f41a8aa5d2f0aa47b1caa828a2",
+    "to": "4838493f4db7d7f27e02a49cfe8576b9786c21d1"
+   },
    "corpus": "russia/tambov/acts",
    "error": null,
-   "finished": "2026-12-01T06:13:27Z",
+   "finished": "2026-12-02T06:01:54Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region68: 1813 law-type documents listed (every page read); 1813 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "no-change",
+   "note": "publication.pravo.gov.ru, block region68: 1825 law-type documents listed (every page read); 1813 held here; 12 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "6800202612010006",
+     "6800202612010007",
+     "6800202612010008",
+     "6800202612010009",
+     "6800202612010010",
+     "6800202612010011",
+     "6800202612010012",
+     "6800202612010013",
+     "6800202612010014",
+     "6800202612010015",
+     "6800202612010026",
+     "6800202612010027"
+    ],
     "changed": [],
     "removed": []
    },
@@ -39,16 +56,39 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "6800202612010006",
+     "6800202612010007",
+     "6800202612010008",
+     "6800202612010009",
+     "6800202612010010",
+     "6800202612010011",
+     "6800202612010012",
+     "6800202612010013",
+     "6800202612010014",
+     "6800202612010015",
+     "6800202612010026",
+     "6800202612010027"
+    ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "1813 law-type documents in block region68; newest published 2026-11-06",
+   "snapshot": "1825 law-type documents in block region68; newest published 2026-12-01",
    "source": "pravo-tambov",
-   "started": "2026-12-01T06:12:12Z",
+   "started": "2026-12-02T06:00:59Z",
    "unexplained": 0,
    "update": {
-    "parts": []
+    "append": {
+     "commits": 1,
+     "corrections": null,
+     "extended_acts": [
+      "zakony-2026"
+     ],
+     "new_acts": []
+    },
+    "parts": [
+     "95-watch-20261202-001.json"
+    ]
    },
    "verify": {
     "cycle_days": 1,
@@ -57,7 +97,7 @@
     "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
     "ok": true,
     "swept": 13,
-    "versions_checked": 261,
+    "versions_checked": 262,
     "versions_differ": 0
    }
   }
