@@ -1,6 +1,6 @@
 # Tambov Oblast: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 19 versions, from 2026-01-30 (latest in force: 2026-12-01) · <http://publication.pravo.gov.ru/documents/block/region68>
+Законы 2026 · 20 versions, from 2026-01-30 (latest in force: 2026-12-04) · <http://publication.pravo.gov.ru/documents/block/region68>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -11,7 +11,14 @@
 | Закон № 13-З | [13-z.md](13-z.md) | 1 | 2026-12-01 |
 | Закон № 14-З | [14-z.md](14-z.md) | 1 | 2026-12-01 |
 | Закон № 15-З | [15-z.md](15-z.md) | 1 | 2026-12-01 |
+| Закон № 16-З | [16-z.md](16-z.md) | 1 | 2026-12-04 |
+| Закон № 17-З | [17-z.md](17-z.md) | 1 | 2026-12-04 |
+| Закон № 18-З | [18-z.md](18-z.md) | 1 | 2026-12-04 |
+| Закон № 19-З | [19-z.md](19-z.md) | 1 | 2026-12-04 |
 | Закон № 2-З | [2-z.md](2-z.md) | 1 | 2026-11-06 |
+| Закон № 20-З | [20-z.md](20-z.md) | 1 | 2026-12-04 |
+| Закон № 21-З | [21-z.md](21-z.md) | 1 | 2026-12-04 |
+| Закон № 22-З | [22-z.md](22-z.md) | 1 | 2026-12-04 |
 | Закон № 3-З | [3-z.md](3-z.md) | 1 | 2026-11-06 |
 | Закон № 4-З | [4-z.md](4-z.md) | 1 | 2026-12-01 |
 | Закон № 5-З | [5-z.md](5-z.md) | 1 | 2026-12-01 |
