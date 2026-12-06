@@ -6,8 +6,8 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Tambov Oblast: Official Internet Portal of Legal Information (region68) · `russia/tambov/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-05 06:20 UTC**.
-- Acts held here: 1 825; current at the source: 1 825; changed at the source since the version held here: 7; no longer at the source: 0.
+- The official source last read and every act held here checked against it: **2026-12-06 06:08 UTC**.
+- Acts held here: 1 832; current at the source: 1 832; changed at the source since the version held here: 0; no longer at the source: 0.
 - Not published: 0 (—); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.md). For programs: [data/checks/latest.json](data/checks/latest.json).
