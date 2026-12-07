@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:24:11Z",
+ "generated": "2026-12-07T06:20:53Z",
  "latest": {
   "pravo-tambov|russia/tambov/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1832,
     "source_in_scope": 1832
    },
-   "check_id": "ru-pravo-tambov-20261206T060758Z",
+   "check_id": "ru-pravo-tambov-20261207T060346Z",
    "commits": null,
    "corpus": "russia/tambov/acts",
    "error": null,
-   "finished": "2026-12-06T06:08:41Z",
+   "finished": "2026-12-07T06:04:39Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region68: 1832 law-type documents listed (every page read); 1832 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1832 law-type documents in block region68; newest published 2026-12-04",
    "source": "pravo-tambov",
-   "started": "2026-12-06T06:07:58Z",
+   "started": "2026-12-07T06:03:46Z",
    "unexplained": 0,
    "update": {
     "parts": []
