@@ -4,18 +4,26 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Tambov Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-10 00:49 UTC, Tambov Oblast: Official Internet Portal of Legal Information (region68): 13 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-11 15:05 UTC, Tambov Oblast: Official Internet Portal of Legal Information (region68): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Tambov Oblast: Official Internet Portal of Legal Information (region68)](http://publication.pravo.gov.ru/documents/block/region68) | `zakony-<year>/` | daily | 2026-12-10 00:49 UTC | no change | watched |
+| [Tambov Oblast: Official Internet Portal of Legal Information (region68)](http://publication.pravo.gov.ru/documents/block/region68) | `zakony-<year>/` | daily | 2026-12-10 00:49 UTC | the check failed | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-11 15:05](checks/2026-12.md#ru-pravo-tambov-20261211t150549z) | pravo-tambov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 14:05](checks/2026-12.md#ru-pravo-tambov-20261211t140556z) | pravo-tambov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 13:06](checks/2026-12.md#ru-pravo-tambov-20261211t130613z) | pravo-tambov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 12:06](checks/2026-12.md#ru-pravo-tambov-20261211t120600z) | pravo-tambov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 11:20](checks/2026-12.md#ru-pravo-tambov-20261211t112045z) | pravo-tambov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 10:05](checks/2026-12.md#ru-pravo-tambov-20261211t100545z) | pravo-tambov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 09:05](checks/2026-12.md#ru-pravo-tambov-20261211t090549z) | pravo-tambov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 05:13](checks/2026-12.md#ru-pravo-tambov-20261211t051345z) | pravo-tambov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-10 00:48](checks/2026-12.md#ru-pravo-tambov-20261210t004812z) | pravo-tambov | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-09 15:55](checks/2026-12.md#ru-pravo-tambov-20261209t155549z) | pravo-tambov | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-08 06:03](checks/2026-12.md#ru-pravo-tambov-20261208t060339z) | pravo-tambov | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
