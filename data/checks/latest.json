@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-11T15:10:49Z",
+ "generated": "2026-12-12T15:10:33Z",
  "latest": {
   "pravo-tambov|russia/tambov/acts": {
-   "attempt": 8,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-tambov-20261211T150549Z",
+   "check_id": "ru-pravo-tambov-20261212T150534Z",
    "commits": null,
    "corpus": "russia/tambov/acts",
    "error": "RuntimeError: russia-tambov-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-11T15:05:51Z",
+   "finished": "2026-12-12T15:05:36Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-tambov",
-   "started": "2026-12-11T15:05:49Z",
+   "started": "2026-12-12T15:05:34Z",
    "unexplained": 0,
    "verify": null
   }
