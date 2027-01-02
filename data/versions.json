@@ -2463,12 +2463,39 @@
     },
     {
      "from": "2026-12-04",
-     "to": null,
-     "status": "as captured",
+     "to": "2026-12-24",
+     "status": "replaced",
      "text_as_of": null,
      "units": 129,
      "source_url": "http://publication.pravo.gov.ru/api/Documents?Block=region68",
      "sha256": "5af40e251b2a0cd695cd6197c5d61c13e4d7f4c40a0021afa80ba69575b12335"
+    },
+    {
+     "from": "2026-12-25",
+     "to": "2026-12-27",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 142,
+     "source_url": "http://publication.pravo.gov.ru/api/Documents?Block=region68",
+     "sha256": "8f4aed8de3c589ae3a3abc672554e8d5a15c5102e68c2d7e8d0b49f72f0697d4"
+    },
+    {
+     "from": "2026-12-28",
+     "to": "2026-12-29",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 151,
+     "source_url": "http://publication.pravo.gov.ru/api/Documents?Block=region68",
+     "sha256": "30c47db663490278ca4ad27244cb0b501d4dad82473c7288ecea5d831cbff8fc"
+    },
+    {
+     "from": "2026-12-30",
+     "to": null,
+     "status": "as captured",
+     "text_as_of": null,
+     "units": 154,
+     "source_url": "http://publication.pravo.gov.ru/api/Documents?Block=region68",
+     "sha256": "7bfb82a954ff525e74f44577287c3ff8018d68065c9d493e6136029b535ed9af"
     }
    ]
   }
